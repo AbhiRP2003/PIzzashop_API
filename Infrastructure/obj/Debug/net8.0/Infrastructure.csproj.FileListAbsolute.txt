@@ -1,0 +1,17 @@
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\bin\Debug\net8.0\Data.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\bin\Debug\net8.0\Domain.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\bin\Debug\net8.0\Domain.pdb
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\bin\Debug\net8.0\Data.pdb
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

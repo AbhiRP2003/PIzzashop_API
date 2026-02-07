@@ -1,0 +1,22 @@
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\bin\Debug\net8.0\Domain.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Demo Projects\Next\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\ref\Domain.dll
+D:\Projects\Pizzashop\PIzzashop_API\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Projects\Pizzashop\PIzzashop_API\Domain\bin\Debug\net8.0\Domain.dll
+D:\Projects\Pizzashop\PIzzashop_API\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.dll
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Projects\Pizzashop\PIzzashop_API\Domain\obj\Debug\net8.0\ref\Domain.dll
